@@ -1,0 +1,17 @@
+# Секреты и личные настройки
+.env
+*.env
+
+# Данные ботов
+bot_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Редакторы и ОС
+.idea/
+.vscode/
+.DS_Store

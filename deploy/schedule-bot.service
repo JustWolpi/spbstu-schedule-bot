@@ -1,0 +1,16 @@
+# Шаблон: deploy/install.sh подставит путь и пользователя
+[Unit]
+Description=Telegram-бот с расписанием
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=@USER@
+WorkingDirectory=@DIR@
+ExecStart=@DIR@/venv/bin/python -u schedule_bot.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
